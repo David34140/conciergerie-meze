@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarifs &amp; estimateur | Conciergerie-Meze</title>
+  <meta name="description" content="Tarif de Conciergerie-Meze : formule unique à 20 % TTC (Mèze, Bouzigues, Marseillan, Loupian, Cap d'Agde), forfait curistes Balaruc dès 119 € TTC.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html" aria-label="Conciergerie-Meze, accueil">
+        <img class="brand-logo" src="images/logo.png" alt="" width="64" height="64">
+        <span><span class="brand-name">Conciergerie-Meze</span><span class="brand-sub">par Profinance</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="tarifs.html" aria-current="page">Tarifs</a>
+        <a href="intendance.html">Intendance</a>
+        <a href="decouvrir-meze.html">Découvrir Mèze</a>
+        <a href="mentions-legales.html">Mentions &amp; Carte T</a>
+        <a class="btn btn-primary" data-calendly href="#">Prendre rendez-vous</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="eyebrow">Honoraires</div>
+        <h1>Un tarif unique : 20 % TTC</h1>
+        <p class="lead">Une formule unique pour toute la région, affichée selon le barème de la loi Hoguet. Le ménage et la blanchisserie sont refacturés directement aux voyageurs.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="grid grid-3">
+          <article class="card featured">
+            <span class="tag">Mèze, Bouzigues, Marseillan, Loupian, Cap d'Agde &amp; Village Naturiste</span>
+            <h3>Formule unique</h3>
+            <div class="price">20 %<small> TTC</small></div>
+            <p>Une seule formule pour toute la région : annonce, réservations, accueil, ménage, tarification dynamique et produits d'accueil. Au Cap d'Agde et au Village Naturiste : gestion intégrale, badges d'accès et déplacements.</p>
+          </article>
+          <article class="card">
+            <span class="tag">Curistes Balaruc (3 sem.)</span>
+            <h3>Forfait thermal</h3>
+            <div class="price">119 €<small> TTC</small></div>
+            <div class="was">Studio / T1 · T2 / T3 : 149 € TTC</div>
+            <p>Forfait thermal sans commission.</p>
+          </article>
+        </div>
+        <p class="note" style="margin-top:22px">Barème complet et conditions : <a href="mentions-legales.html">mentions légales &amp; barème loi Hoguet</a>.</p>
+      </div>
+    </section>
+
+    <!-- Photo encadrée : la plage de Mèze, à gauche du texte -->
+    <section class="section">
+      <div class="wrap split split-photo-left">
+        <figure class="photo framed" style="--img:url('images/plage-meze.jpg'); background-position: 22% 50%; min-height: 300px" role="img" aria-label="La plage de Mèze au bord de l'étang de Thau, avec un palmier et le Mont Saint-Clair">
+          <figcaption>La plage de Mèze &amp; l'étang de Thau<span class="credit">Photo : Ville de Mèze</span></figcaption>
+        </figure>
+        <div>
+          <div class="eyebrow">Tout le bassin de Thau</div>
+          <h2>Un seul tarif, de la plage de Mèze au Cap d'Agde</h2>
+          <p class="lead">Pas de grille compliquée : 20 % TTC sur vos revenus locatifs, et c'est tout. Le ménage et le linge sont payés par les voyageurs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap two">
+        <div class="panel">
+          <h2>Estimateur d'honoraires</h2>
+          <p class="note">Calculez vos honoraires mensuels (20 % TTC) à partir de vos revenus locatifs.</p>
+          <div class="field">
+            <label for="revenus">Revenus locatifs : <span id="revenus-valeur">2 000 €</span> / mois</label>
+            <input type="range" id="revenus" min="500" max="6000" step="50" value="2000">
+          </div>
+          <div class="result">
+            Honoraires estimés
+            <strong id="honoraires">400 € TTC / mois</strong>
+            <span class="note">Revenus après honoraires : <span id="net">1 600 €</span></span>
+          </div>
+          <p class="note" style="margin-top:14px">Estimation indicative calculée au taux de 20 % TTC, hors frais de ménage et de blanchisserie refacturés aux voyageurs.</p>
+        </div>
+
+        <div class="panel">
+          <h2>Demander mon estimation gratuite</h2>
+          <form id="contact-form">
+            <div class="field">
+              <label for="nom">Votre nom *</label>
+              <input id="nom" name="nom" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="contact">Téléphone ou e-mail *</label>
+              <input id="contact" name="contact" type="text" required>
+            </div>
+            <div class="field">
+              <label for="formule-demande">Formule &amp; secteur</label>
+              <select id="formule-demande" name="formule">
+                <option>Mèze, Bouzigues, Marseillan, Loupian, Cap d'Agde — 20 % TTC</option>
+                <option>Balaruc-les-Bains — Forfait Thermal 119 € TTC</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="logement">Votre logement</label>
+              <textarea id="logement" name="logement" rows="4" placeholder="Type de bien, adresse approximative, capacité…"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap center">
+        <h2>Préférez-vous en parler ?</h2>
+        <p class="lead">Réservez un appel découverte de 15 minutes.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" data-calendly href="#">Prendre rendez-vous</a>
+          <a class="btn btn-outline" data-whatsapp href="#">Écrire sur WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-in">
+        <div>
+          <h3>Conciergerie-Meze</h3>
+          <p>Cabinet immobilier carte T · Mèze &amp; étang de Thau</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="intendance.html">Intendance</a></li>
+            <li><a href="decouvrir-meze.html">Découvrir Mèze</a></li>
+            <li><a href="mentions-legales.html">Mentions légales &amp; Carte T</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>37 Chemin des Montarels, 34140 Mèze</li>
+            <li><a href="tel:+33668701440">06 68 70 14 40</a></li>
+            <li><a href="mailto:contact@conciergerie-meze.fr">contact@conciergerie-meze.fr</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">© 2026 Conciergerie-Meze · une activité de la SARL Profinance · Mèze · <a href="mentions-legales.html">Mentions légales &amp; Carte T</a></div>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp href="#" aria-label="Discuter sur WhatsApp">WhatsApp</a>
+  <script src="site.js"></script>
+</body>
+</html>

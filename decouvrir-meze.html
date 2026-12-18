@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Découvrir Mèze et l'étang de Thau | Conciergerie-Meze</title>
+  <meta name="description" content="Que faire à Mèze et autour de l'étang de Thau ? Port, vieille ville, plage, halles, huîtres de Bouzigues, Marseillan, Loupian, Balaruc et Cap d'Agde : le guide de votre conciergerie.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Mosaïque Découvrir Mèze : cartes de tailles différentes */
+    .grid.mosaic { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: minmax(230px, auto); grid-auto-flow: dense; gap: 20px; }
+    .grid.mosaic > .spot { width: auto; max-width: none; height: auto; aspect-ratio: auto; margin: 0; }
+    .grid.mosaic .m-big   { grid-column: span 4; grid-row: span 2; }
+    .grid.mosaic .m-small { grid-column: span 2; }
+    .grid.mosaic .m-half  { grid-column: span 3; min-height: 300px; }
+    .grid.mosaic .m-tall  { grid-column: span 2; grid-row: span 2; }
+    .grid.mosaic .m-wide  { grid-column: span 4; }
+    .grid.mosaic .m-full  { grid-column: 1 / -1; min-height: 340px; }
+    @media (max-width: 900px) {
+      .grid.mosaic { grid-template-columns: repeat(2, 1fr); }
+      .grid.mosaic .m-small { grid-column: span 1; }
+      .grid.mosaic .m-big, .grid.mosaic .m-half, .grid.mosaic .m-wide, .grid.mosaic .m-full { grid-column: 1 / -1; grid-row: auto; }
+      .grid.mosaic .m-tall { grid-column: span 1; grid-row: span 2; }
+    }
+    @media (max-width: 600px) {
+      .grid.mosaic { grid-template-columns: 1fr; }
+      .grid.mosaic > .spot { grid-column: 1 / -1 !important; grid-row: auto !important; }
+      .grid.mosaic > .spot.has-photo { min-height: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html" aria-label="Conciergerie-Meze, accueil">
+        <img class="brand-logo" src="images/logo.png" alt="" width="64" height="64">
+        <span><span class="brand-name">Conciergerie-Meze</span><span class="brand-sub">par Profinance</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="intendance.html">Intendance</a>
+        <a href="decouvrir-meze.html" aria-current="page">Découvrir Mèze</a>
+        <a href="mentions-legales.html">Mentions &amp; Carte T</a>
+        <a class="btn btn-primary" data-calendly href="#">Prendre rendez-vous</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="eyebrow">Le guide de votre conciergerie</div>
+        <h1>Découvrir Mèze et l'étang de Thau</h1>
+        <p class="lead">Ce que vos voyageurs aimeront autour de votre bien : les lieux à voir, et le temps qu'il faut pour s'y rendre depuis Mèze.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="grid grid-3 grid-three mosaic">
+          <article class="service spot has-photo label-slim m-big" style="--img:url('images/quai-meze.jpg')">
+            <div class="eyebrow">Mèze</div>
+            <h3>Le port et les quais</h3>
+            <p>Premier port conchylicole de la Méditerranée : les quais, les bateaux et les tables ouvertes sur l'étang. L'endroit idéal pour une promenade en fin de journée.</p>
+            <p class="dist"><strong>Au cœur de la ville</strong></p>
+          </article>
+          <article class="service spot m-small">
+            <div class="eyebrow">Mèze</div>
+            <h3>La vieille ville</h3>
+            <p>Ruelles, façades fleuries et petites places : le centre se visite à pied, au calme, en quelques dizaines de minutes.</p>
+            <p class="dist"><strong>À pied depuis le port</strong></p>
+          </article>
+          <article class="service spot m-small">
+            <div class="eyebrow">Mèze</div>
+            <h3>Les halles</h3>
+            <p>Produits locaux, coquillages et spécialités du bassin de Thau : de quoi composer un repas au retour d'un séjour.</p>
+            <p class="dist"><strong>Au centre-ville</strong></p>
+          </article>
+          <article class="service spot has-photo label-top label-slim m-half" style="--img:url('images/baphin-meze.jpg'); background-position: 45% 60%">
+            <div class="eyebrow">Mèze</div>
+            <h3>Le bord de l'étang</h3>
+            <p>Une balade le long de l'eau, à deux pas du port et de ses restaurants. L'été, la grande place voisine s'anime au rythme des festivités.</p>
+            <p class="dist"><strong>À pied depuis le port</strong></p>
+          </article>
+          <article class="service spot has-photo label-slim m-half" style="--img:url('images/plage-meze.jpg'); background-position: 15% 50%">
+            <div class="eyebrow">Mèze</div>
+            <h3>La plage et l'étang</h3>
+            <p>Une plage sur l'étang de Thau, avec le Mont Saint-Clair à l'horizon : baignade, balade et couchers de soleil.</p>
+            <p class="dist"><strong>Quelques minutes du centre</strong></p>
+          </article>
+          <article class="service spot has-photo label-top label-slim m-tall" style="--img:url('images/huitre-bouzigues.jpg'); background-position: 60% 50%">
+            <div class="eyebrow">Bouzigues</div>
+            <h3>Bouzigues et ses huîtres</h3>
+            <p>Le village des huîtres et des moules de Thau : dégustation face aux parcs, directement chez les producteurs.</p>
+            <p class="dist"><strong>Environ 8 minutes en voiture</strong></p>
+          </article>
+          <article class="service spot m-small">
+            <div class="eyebrow">Loupian</div>
+            <h3>Loupian et ses vignes</h3>
+            <p>Vignobles, caves et villa gallo-romaine : un petit détour entre terre et lagune.</p>
+            <p class="dist"><strong>Environ 8 minutes en voiture</strong></p>
+          </article>
+          <article class="service spot m-small">
+            <div class="eyebrow">Marseillan</div>
+            <h3>Marseillan</h3>
+            <p>Port, canal du Midi et quais animés : la douceur de vivre au bord de l'étang.</p>
+            <p class="dist"><strong>Environ 15 minutes en voiture</strong></p>
+          </article>
+          <article class="service spot m-wide">
+            <div class="eyebrow">Balaruc</div>
+            <h3>Balaruc-les-Bains</h3>
+            <p>Station thermale : nos forfaits curistes permettent d'accueillir les voyageurs venus suivre une cure.</p>
+            <p class="dist"><strong>Environ 20 minutes en voiture</strong></p>
+          </article>
+          <article class="service spot has-photo label-top label-slim m-full" style="--img:url('images/port-capdagde.jpg'); background-position: 50% 55%">
+            <div class="eyebrow">Cap d'Agde</div>
+            <h3>Le Cap d'Agde</h3>
+            <p>Plages, port de plaisance et animations l'été : la destination balnéaire proche de Mèze.</p>
+            <p class="dist"><strong>Environ 25 minutes en voiture</strong></p>
+          </article>
+        </div>
+        <p class="note center illus">Durées indicatives, depuis le centre de Mèze, hors affluence estivale. Photos de la plage et du bord de l'étang : Ville de Mèze. Photo des huîtres : image d'illustration.</p>
+      </div>
+    </section>
+
+    <!-- Bandeau photo : coucher de soleil sur l'étang de Thau -->
+    <section class="banner" style="--img:url('images/soleil-meze.jpg')" role="img" aria-label="Coucher de soleil sur les parcs à huîtres de l'étang de Thau">
+      <div class="wrap">
+        <div class="eyebrow">L'étang de Thau</div>
+        <h2>Le soir, le soleil se couche sur les parcs à huîtres</h2>
+        <p class="lead">C'est le moment que vos voyageurs racontent en rentrant. Et c'est souvent celui qui les fait revenir.</p>
+      </div>
+      <p class="credit">Photo : Ville de Mèze</p>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap center">
+        <h2>Votre bien est situé dans ce secteur ?</h2>
+        <p class="lead">Nous nous occupons de l'accueil des voyageurs, du ménage et de la gestion : vous profitez de vos revenus sans contraintes.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" data-calendly href="#">Prendre rendez-vous</a>
+          <a class="btn btn-outline" href="tel:+33668701440">Appeler le 06 68 70 14 40</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-in">
+        <div>
+          <h3>Conciergerie-Meze</h3>
+          <p>Cabinet immobilier carte T · Mèze &amp; étang de Thau</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="intendance.html">Intendance</a></li>
+            <li><a href="decouvrir-meze.html">Découvrir Mèze</a></li>
+            <li><a href="mentions-legales.html">Mentions légales &amp; Carte T</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>37 Chemin des Montarels, 34140 Mèze</li>
+            <li><a href="tel:+33668701440">06 68 70 14 40</a></li>
+            <li><a href="mailto:contact@conciergerie-meze.fr">contact@conciergerie-meze.fr</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">© 2026 Conciergerie-Meze · une activité de la SARL Profinance · Mèze · <a href="mentions-legales.html">Mentions légales &amp; Carte T</a></div>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp href="#" aria-label="Discuter sur WhatsApp">WhatsApp</a>
+  <script src="site.js"></script>
+</body>
+</html>
