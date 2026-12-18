@@ -365,7 +365,7 @@ p { margin: 0 0 1em; }
 
 /* Ordinateur : texte calé à droite, pour équilibrer le mât à gauche de la photo */
 @media (min-width: 701px) {
-  .hero .wrap { text-align: right; }
+  .hero .wrap { text-align: right; padding-right: clamp(0px, 3vw, 40px); }
   .hero h1, .hero p.lead { margin-left: auto; }
   .hero p.lead { max-width: 74ch; }
   .hero .btn-row { justify-content: flex-end; }
