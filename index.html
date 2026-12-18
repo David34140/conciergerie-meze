@@ -142,6 +142,29 @@
       </div>
     </section>
 
+    <style>
+      /* Bandeau du soir : texte compact en haut à droite, dans les nuages, au-dessus du soleil */
+      .banner.banner-soir { padding-top: clamp(14px, 2vw, 28px); }
+      .banner.banner-soir .eyebrow { margin-bottom: 0.3em; }
+      .banner.banner-soir h2 { font-size: clamp(1.3rem, 2.1vw, 1.9rem); white-space: nowrap; max-width: none; margin-bottom: 0.2em; }
+      .banner.banner-soir .lead { font-size: 0.98rem; max-width: 56ch; line-height: 1.45; }
+      @media (max-width: 700px) {
+        .banner.banner-soir { background-position: center, 100% 60%, center !important; }
+        .banner.banner-soir h2 { white-space: normal; }
+        .banner.banner-soir .lead { font-size: 0.9rem; }
+        .banner.banner-soir .credit { font-size: 0.68rem; right: 10px; left: 10px; text-align: right; }
+      }
+    </style>
+    <!-- Bandeau photo : la sculpture du poisson au coucher du soleil (photo maison) -->
+    <section class="banner banner-right banner-soir" style="--img:url('images/poisson-couchant-meze.jpg'); background-position: center, center 40%, center" role="img" aria-label="Le Baphin de Thau, sculpture de Nicolas Jouas, sur la promenade de Mèze au coucher du soleil">
+      <div class="wrap">
+        <div class="eyebrow">Le soir à Mèze</div>
+        <h2>Le soleil se couche sur l'étang</h2>
+        <p class="lead">Une balade sur la promenade, à deux pas du port, jusqu'au Baphin de Thau : le genre de moment que vos voyageurs n'oublient pas.</p>
+      </div>
+      <p class="credit">« Le Baphin de Thau », Nicolas Jouas, 2017 · Photo : Conciergerie-Meze</p>
+    </section>
+
     <section class="section alt">
       <div class="wrap">
         <div class="contact-box">
@@ -188,7 +211,7 @@
           </ul>
         </div>
       </div>
-      <div class="copy">© 2026 Conciergerie-Meze · une activité de la SARL Profinance · Mèze · <a href="mentions-legales.html">Mentions légales &amp; Carte T</a> · Photos de Mèze : Ville de Mèze</div>
+      <div class="copy">© 2026 Conciergerie-Meze · une activité de la SARL Profinance · Mèze · <a href="mentions-legales.html">Mentions légales &amp; Carte T</a> · Photos de Mèze : Ville de Mèze et Conciergerie-Meze</div>
     </div>
   </footer>
 
