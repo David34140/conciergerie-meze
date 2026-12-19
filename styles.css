@@ -370,3 +370,9 @@ p { margin: 0 0 1em; }
   .hero p.lead { max-width: 74ch; }
   .hero .btn-row { justify-content: flex-end; }
 }
+/* Port au coucher du soleil (Découvrir Mèze) : texte décalé à droite et phrase remontée, hors des immeubles */
+@media (min-width: 860px) {
+  .banner.banner-port .wrap > * { margin-left: clamp(40px, 6vw, 90px); }
+  .banner.banner-port h2 { margin-bottom: 0.3em; }
+  .banner.banner-port .lead { margin-top: 0; max-width: 52ch; }
+}
