@@ -376,3 +376,8 @@ p { margin: 0 0 1em; }
   .banner.banner-port h2 { margin-bottom: 0.3em; }
   .banner.banner-port .wrap > .lead { margin-top: 0; max-width: min(48ch, 56vw); margin-left: calc(38vw - (100vw - min(1120px, 100vw - 40px)) / 2); }
 }
+/* Plage de Mèze en hiver (Intendance) : texte un peu plus à droite et plus haut, loin des palmiers */
+@media (min-width: 860px) {
+  .banner.banner-hiver { padding-top: clamp(34px, 5vw, 76px); }
+  .banner.banner-hiver .wrap > * { margin-left: clamp(30px, 5vw, 80px); }
+}
