@@ -17,6 +17,49 @@
     .service.has-thumb .thumb { aspect-ratio: 4 / 3; background: var(--img) center / cover no-repeat, linear-gradient(135deg, #8fb8d4, #dcebf3 60%, #e3c9a8); margin-bottom: 16px; }
     .service.has-thumb svg { display: none; }
     .service.has-thumb h3, .service.has-thumb p { padding: 0 20px; }
+
+    /* Bandeau du haut : photo des barques sur l'étang de Thau (Adobe Stock n° 85309035), titre dans le ciel bleu */
+    .page-hero.hero-photo {
+      position: relative; isolation: isolate; overflow: hidden;
+      /* Hauteur calée sur le panorama : on garde toute la photo, sans zoomer */
+      min-height: clamp(300px, 27.5vw, 520px);
+      padding: clamp(16px, 1.8vw, 30px) 0 40px;
+      background: var(--img) center 100% / cover no-repeat, linear-gradient(135deg, #2f6f80, #1d4a5a);
+      border-bottom: 0;
+    }
+    /* Voile léger en haut seulement : le texte se lit dans le ciel, les barques restent nettes */
+    .page-hero.hero-photo::after {
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(180deg, rgba(12, 38, 48, 0.28) 0%, rgba(12, 38, 48, 0.10) 30%, rgba(12, 38, 48, 0) 45%);
+    }
+    .page-hero.hero-photo .eyebrow { color: #f3d3a8; font-size: 0.72rem; margin-bottom: 4px; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5); }
+    .page-hero.hero-photo h1 { color: #fff; font-size: clamp(1.45rem, 2.4vw, 2.2rem); margin: 0 0 0.2em; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.5), 0 1px 3px rgba(0, 0, 0, 0.35); }
+    /* Phrase décalée à droite : elle ne passe pas sur le Mont Saint-Clair (à gauche de la photo) */
+    .page-hero.hero-photo .lead {
+      color: #fff; font-size: clamp(0.85rem, 1.05vw, 1rem); line-height: 1.4;
+      max-width: 58ch; margin-left: auto; text-align: right;
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65), 0 1px 2px rgba(0, 0, 0, 0.4);
+    }
+    /* Ordinateur : phrase sur deux lignes exactement, qui commence juste après le petit voilier
+       (le voilier est à environ 33 % de la largeur de l'écran) et s'arrête avant les arbres de droite */
+    @media (min-width: 901px) {
+      .page-hero.hero-photo .lead {
+        max-width: none; text-align: left; white-space: nowrap;
+        font-size: clamp(0.78rem, 1.3vw, 1.05rem);
+        margin-left: calc(35vw - (100vw - min(1120px, 100vw - 40px)) / 2); margin-right: 0;
+      }
+    }
+    @media (max-width: 900px) { .page-hero.hero-photo .lead br { display: none; } }
+    .page-hero.hero-photo .credit {
+      position: absolute; right: 18px; bottom: 10px; margin: 0;
+      font-size: 0.78rem; color: #fff; opacity: 0.95; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+    }
+    /* Téléphone : la photo est trop étroite pour tout mettre dans le ciel, on agrandit le bandeau et on renforce le voile */
+    @media (max-width: 700px) {
+      .page-hero.hero-photo { min-height: 520px; padding-top: 22px; background-position: 22% 100%, center; }
+      .page-hero.hero-photo .lead { margin-left: 0; text-align: left; font-size: 0.95rem; }
+      .page-hero.hero-photo::after { background: linear-gradient(180deg, rgba(12, 38, 48, 0.5) 0%, rgba(12, 38, 48, 0.3) 45%, rgba(12, 38, 48, 0) 65%); }
+    }
   </style>
 </head>
 <body>
@@ -39,12 +82,14 @@
   </header>
 
   <main>
-    <section class="page-hero">
+    <!-- Bandeau du haut : barques au bord de l'étang de Thau (Adobe Stock n° 85309035, licence standard) -->
+    <section class="page-hero hero-photo" style="--img:url('images/etang-thau-barques-adobe-85309035.jpg')" role="img" aria-label="Barques colorées tirées sur la rive de l'étang de Thau, face au Mont Saint-Clair">
       <div class="wrap">
         <div class="eyebrow">Services à l'année</div>
         <h1>Intendance de résidences secondaires</h1>
-        <p class="lead">Même si vous ne louez pas votre logement, nous veillons sur votre bien toute l'année à Mèze, Bouzigues, Marseillan, Loupian et au Cap d'Agde.</p>
+        <p class="lead">Même si vous ne louez pas votre logement, nous veillons sur votre bien<br> toute l'année à Mèze, Bouzigues, Marseillan, Loupian et au Cap d'Agde.</p>
       </div>
+      <p class="credit">Barques au bord de l'étang de Thau · Photo : Adobe Stock</p>
     </section>
 
     <section class="section">
